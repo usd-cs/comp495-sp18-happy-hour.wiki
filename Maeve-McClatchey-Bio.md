@@ -1,0 +1,3 @@
+# Maeve McClatchey
+
+Maeve McClatchey is a senior at the University of San Diego studying Computer Science with a minor in Business Administration. Her studiesbegan her final year of high school when a teacher encouraged her to try programming due to an interest in combining math and creativity in an effort to solve problems. Throughout her college career, Maeve has enjoyed taking various courses spanning from Embedded Software to Mobile App Developmentin addition to a well-rounded liberal arts education. Maeve interned with both The Macaluso Group in New Jersey and General Atomics in San Diego, providing valuable experiencesprogramming in C on different scales ofprojects. When she is not busy writing code, Maeve enjoys spending time with friends and walks on the beach. 
